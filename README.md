@@ -38,18 +38,29 @@ VLSI Logic and Timing Analysis Tool is a C++ based application designed to evalu
 Refer to [Working Principle](docs/working_principle.md).
 
 ## Repository Structure
-
-```text
 VLSI-Logic-and-Timing-Analysis-Tool/
+│
 ├── src/
+│   ├── main.cpp
+│   ├── algorithm.cpp
+│   └── utilities.cpp
+│
 ├── include/
+│   └── project.h
+│
 ├── tests/
+│   └── test.cpp
+│
 ├── data/
+│   ├── sample_input.txt
+│   └── sample_output.txt
+│
 ├── docs/
+│   └── working_principle.md
+│
 ├── README.md
 ├── Makefile
 └── LICENSE
-```
 
 ## Compilation
 
